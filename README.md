@@ -1,19 +1,37 @@
 # SQL Project 2
 
-This repository contains an earlier SQL Project 2 archive:
+This repository contains the SQL Project 2 archive:
 
 - `SQL-Project-2.zip`
 
-## Project 2 — SQL Retail Analytics
+## Project files
 
-A separate, completed SQLite portfolio project built from a synthetic retail dataset covering January–December 2025.
+The project is currently packaged as a ZIP archive. Download and extract it to inspect the SQL scripts and any supporting project materials.
+
+## Suggested review workflow
+
+1. Extract the ZIP archive.
+2. Identify the database engine and schema expected by the scripts.
+3. Review the scripts before execution.
+4. Run the work in a test database and verify the outputs.
+5. Add a project summary, query explanations and screenshots after reviewing the archive contents.
+
+## Repository note
+
+The archive is present, but its detailed contents have not yet been catalogued in this repository. This README does not assume specific analyses or results.
+
+---
+
+## Separate portfolio project: SQL Retail Analytics & Business Intelligence
+
+This is a separate, completed SQLite portfolio project using a synthetic retail dataset covering January–December 2025. The earlier `SQL-Project-2.zip` archive above is retained unchanged.
 
 ### Project scope
 
-- Four source datasets imported as staging tables: Sales, Products, Customers, and Targets.
-- Four final relational tables: `sales`, `products`, `customers`, and `targets`.
+- Four imported source datasets: Sales, Products, Customers, and Targets.
+- Four final relational tables: `sales`, `products`, `customers`, and `targets`, plus four retained staging tables.
 - Data-quality checks for missing values, duplicates, business rules, dimensional integrity, and target records.
-- 40 numbered SQL scripts covering validation, schema creation, loading, business analysis, reusable views, and verification.
+- 45 individual SQL files in `Project_2_SQL_Retail_Analytics/SQL Scripts/`, numbered 01–40, including separate create/test files for the reusable views.
 - Five reusable SQL views for monthly, regional, customer-segment, product, and target performance.
 - Seven selected screenshots documenting database structure, validation, and business results.
 
@@ -28,20 +46,10 @@ A separate, completed SQLite portfolio project built from a synthetic retail dat
 
 The dataset is synthetic and intended for portfolio demonstration. Amounts are presented without a currency symbol because the source workbook does not specify a currency code.
 
-### Complete project package
+### Project files
 
-The complete project archive will be added as `Project_2_SQL_Retail_Analytics.zip`. It contains:
+- `Project_2_SQL_Retail_Analytics/README.md` — project overview and review guidance.
+- `Project_2_SQL_Retail_Analytics/SQL Scripts/` — all 45 individual SQL files.
+- `Project_2_SQL_Retail_Analytics.zip` — complete package containing the database, source workbook, four CSV files, seven screenshots, and the edited Word report. This archive still needs to be uploaded to the repository.
 
-- `Data/` — SQLite database, original workbook, and four CSV files.
-- `SQL Scripts/` — all 40 numbered SQL scripts.
-- `Screenshots/` — seven evidence screenshots.
-- `Reports/` — the edited report, retaining its original filename and contents.
-
-The earlier `SQL-Project-2.zip` archive is retained separately and has not been replaced.
-
-## Suggested review workflow
-
-1. Download and extract the complete Project 2 package.
-2. Open `Data/retail_sales_intelligence.db` in DB Browser for SQLite.
-3. Review the SQL scripts in numerical order.
-4. Inspect the report and screenshots for documented validation and business findings.
+The edited report is named `Project 2_SQL Retail Analytics Report.docx`; its filename and document contents are to remain unchanged.
