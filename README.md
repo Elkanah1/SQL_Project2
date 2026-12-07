@@ -50,6 +50,6 @@ The dataset is synthetic and intended for portfolio demonstration. Amounts are p
 
 - `Project_2_SQL_Retail_Analytics/README.md` — project overview and review guidance.
 - `Project_2_SQL_Retail_Analytics/SQL Scripts/` — all 45 individual SQL files.
-- `Project_2_SQL_Retail_Analytics.zip` — complete package containing the database, source workbook, four CSV files, seven screenshots, and the edited Word report. This archive still needs to be uploaded to the repository.
+- `Project_2_SQL_Retail_Analytics.zip` — complete package containing the database, source workbook, four CSV files, seven screenshots, and the edited Word report. The archive is available in the repository root.
 
 The edited report is named `Project 2_SQL Retail Analytics Report.docx`; its filename and document contents are to remain unchanged.
